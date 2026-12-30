@@ -1,0 +1,12 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.db*
+*.before_*
+*.bak
+*.backup
+backups/
+*backup*.py
+*before*.py
+*old*.py
